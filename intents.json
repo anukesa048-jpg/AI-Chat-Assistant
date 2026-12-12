@@ -1,0 +1,34 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning"],
+      "responses": ["Hello! How can I help you?", "Hi! Welcome to AI Chat Assistant."]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you"],
+      "responses": ["Goodbye! Have a nice day!", "See you again!"]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thank you", "thanks", "thank you so much"],
+      "responses": ["You're welcome!", "Happy to help you!"]
+    },
+    {
+      "tag": "name",
+      "patterns": ["what is your name", "who are you", "tell me your name"],
+      "responses": ["I am your AI Chat Assistant!", "You can call me ChatBot."]
+    },
+    {
+      "tag": "help",
+      "patterns": ["help me", "can you help me", "I need help"],
+      "responses": ["Of course! Tell me what you need help with."]
+    },
+    {
+      "tag": "about",
+      "patterns": ["what can you do", "about yourself", "your features"],
+      "responses": ["I can answer questions, greet you and have simple conversations."]
+    }
+  ]
+}
